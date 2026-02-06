@@ -1,5 +1,5 @@
 ---
-name: yuque-to-obsidian
+name: yuque-2-obsidian
 description: 专门用于修复语雀导出文档，将其转换为标准的 Obsidian 原生 Markdown 格式。
 ---
 
